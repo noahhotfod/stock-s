@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sub $10 Stock Watchlist</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #0b1220;
+        color: white;
+        padding: 20px;
+    }
+    h1 {
+        color: #4cc9f0;
+    }
+    .card {
+        background: #111a2e;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 10px;
+        border: 1px solid #1f2a44;
+    }
+    button {
+        background: #4cc9f0;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .ticker {
+        font-size: 18px;
+        font-weight: bold;
+        color: #90e0ef;
+    }
+    .reason {
+        font-size: 13px;
+        opacity: 0.8;
+        margin-top: 4px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🔥 Sub-$10 Momentum Watchlist</h1>
+<p>Click "Copy Tickers" → paste into Webull search or watchlist</p>
+
+<div id="list">
+
+<div class="card">
+<div class="ticker">EOSE</div>
+<div class="reason">Energy storage hype + high retail volatility</div>
+</div>
+
+<div class="card">
+<div class="ticker">ADMA</div>
+<div class="reason">Biotech momentum + news-driven swings</div>
+</div>
+
+<div class="card">
+<div class="ticker">RCAT</div>
+<div class="reason">Drone / defense speculation stock</div>
+</div>
+
+<div class="card">
+<div class="ticker">AVAH</div>
+<div class="reason">Healthcare turnaround + earnings volatility</div>
+</div>
+
+<div class="card">
+<div class="ticker">CNTB</div>
+<div class="reason">Low float biotech = big % moves</div>
+</div>
+
+<div class="card">
+<div class="ticker">MBLY</div>
+<div class="reason">AI driving/autonomous narrative exposure</div>
+</div>
+
+<div class="card">
+<div class="ticker">CLF</div>
+<div class="reason">Steel/materials macro-sensitive mover</div>
+</div>
+
+</div>
+
+<button onclick="copyTickers()">📋 Copy All Tickers</button>
+
+<script>
+function copyTickers() {
+    let tickers = document.getElementsByClassName("ticker");
+    let text = "";
+
+    for (let i = 0; i < tickers.length; i++) {
+        text += tickers[i].innerText + " ";
+    }
+
+    navigator.clipboard.writeText(text.trim());
+
+    alert("Tickers copied! Paste into Webull watchlist or search.");
+}
+</script>
+
+</body>
+</html>
